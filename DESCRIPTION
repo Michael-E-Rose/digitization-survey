@@ -1,0 +1,23 @@
+Package: digitizationsurvey
+Title: Code and Data of the Survey on Knowledge about Norms concerning Digital Transformation
+Version: 0.1.0
+Authors@R: c(
+    person(given = c("Michael", "E."), family = "Rose", email = "michael@example.com", role = c("aut", "cre", "com")),
+    person("Jörg", "Hoffmann", role = "ctb"),
+    person("Dietmar", "Harhoff", role = "ctb"))
+Description: Code and data of the survey on knowledge about norms concerning
+    digital transformation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.2.3
+Depends: R (>= 4.5.2)
+Imports: 
+    broom,
+    dotwhisker,
+    dplyr,
+    ggpattern,
+    haven,
+    RcppTOML
+Suggests: 
+    devtools
+RmdDescription: README.md

@@ -1,0 +1,6 @@
+[directories]
+input_file = "input/mpi-digital.sav"
+figures_dir = "./output/figures"
+statistics_dir = "./output/statistics"
+maintenance_dir = "./output/maintenance"
+tables_dir = "./output/tables"
